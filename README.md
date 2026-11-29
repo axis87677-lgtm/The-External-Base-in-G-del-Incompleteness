@@ -5,6 +5,7 @@
 **P(x)** holds if and only if:
 
 If x is a Gödel-incomplete system, then the self-reference that produces the incompleteness is constructed by a primitive recursive substitution function, and that function requires a base-case value that is supplied externally to complete the self-reference. Therefore the incompleteness of x is contingent on another system.
+
 P(x) ⇔ (GödelIncomplete(x) → (SelfRefByPrimRec(x) ∧ RequiresExternalBase(x)))Text
 Where:
 
