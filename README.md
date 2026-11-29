@@ -6,8 +6,7 @@
 
 If x is a Gödel-incomplete system, then the self-reference that produces the incompleteness is constructed by a primitive recursive substitution function, and that function requires a base-case value that is supplied externally to complete the self-reference. Therefore the incompleteness of x is contingent on another system.
 
-P(x) ⇔ (GödelIncomplete(x) → (SelfRefByPrimRec(x) ∧ RequiresExternalBase(x)))Text
-Where:
+P(x) ⇔ (GödelIncomplete(x) → (SelfRefByPrimRec(x) ∧ RequiresExternalBase(x))) Where:
 
 - **GödelIncomplete(x)**: x is consistent, recursively axiomatizable, and of sufficient arithmetic strength for the incompleteness theorems.
 - **SelfRefByPrimRec(x)**: the Diagonal Lemma sentence for x is produced by a primitive recursive substitution function.
