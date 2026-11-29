@@ -39,3 +39,18 @@ Incompleteness is not a closed internal fact. It appears only when the base valu
 The common presentation treats the Diagonal Lemma and the resulting incompleteness as something the formal system does to itself. The structure does not support that reading. The primitive recursion that builds the self-reference has an external base. That base is provided in the metalanguage. Without it there is no Diagonal Lemma and no Gödel sentence.
 
 The internal system cannot verify itself. An outside one does.
+
+
+# For showing contignency:
+
+P(x) holds if and only if:If the external base-case value is not supplied, then the primitive recursion that constructs the self-reference cannot start. The system cannot supply this value itself, because it cannot prove its own consistency. Therefore no Gödel self-reference can be formed, and the incompleteness of x is contingent on an external source that supplies the base value.
+
+P(x) ⇔ (¬ExternalBaseSupplied(x) → ¬SelfRefCanStart(x)) ∧ ¬CanSupplyOwnConsistency(x)Where:
+
+ExternalBaseSupplied(x): the base-case value required by the primitive recursive substitution function is given from outside x.
+
+SelfRefCanStart(x): the recursive construction of the Diagonal Lemma sentence can begin.
+
+CanSupplyOwnConsistency(x): x can prove its own consistency from within.
+
+Without the external base the recursion has no starting value, so the self-reference never forms. The system cannot generate that value itself. It is contingent on the outside source that supplies it.
