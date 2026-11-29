@@ -54,3 +54,6 @@ SelfRefCanStart(x): the recursive construction of the Diagonal Lemma sentence ca
 CanSupplyOwnConsistency(x): x can prove its own consistency from within.
 
 Without the external base the recursion has no starting value, so the self-reference never forms. The system cannot generate that value itself. It is contingent on the outside source that supplies it.
+---
+
+## What Gödel incompleteness is: it shows that systems that are incomplete need to be completed by an external one.
